@@ -1,0 +1,163 @@
+    <!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню кафе</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="menu-container">
+
+    <h1 class="title">🍽️ Меню кафе</h1>
+
+    <div class="buttons">
+        <button onclick="filterMenu('all')">Все</button>
+        <button onclick="filterMenu('food')">Основні страви</button>
+        <button onclick="filterMenu('dessert')">Десерти</button>
+        <button onclick="filterMenu('drink')">Напої</button>
+    </div>
+
+    <div class="menu-items">
+
+        <div class="item food">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1SYFyvv5A8OxNbrzLHWBv8X7Q-9oNoNZ3XwgiZvVFnoHJnaNfaxNk5pnis8DZ0eUqS1bYpb-MRCuFTTUxG7-JJl_Vx_-iRtSL4JWTdrtp&s=10" alt="Піцца Маргарита">
+            <h3>Піцца Маргарита 🍕</h3>
+            <p class="desc">Класична з сиром та томатами</p>
+            <p class="price">120 грн</p>
+            <button onclick="addToCart('Піцца Маргарита', 120)">Додати</button>
+        </div>
+
+        <div class="item food">
+            <img src="https://adriano.com.ua/wp-content/uploads/2022/08/%D0%9F%D1%96%D1%86%D0%B0-%D0%BF%D0%B5%D0%BF%D0%B5%D1%80%D0%BE%D0%BD%D1%96-%D1%80%D0%B5%D1%86%D0%B5%D0%BF%D1%82-%D0%B2%D1%96%D0%B4-%D0%BF%D1%96%D1%86%D0%B5%D1%80%D1%96%D1%96%CC%88-22Adriano22.jpg" alt="Піцца Пепероні">
+            <h3>Піцца Пепероні 🍕</h3>
+            <p class="desc">Пікантна ковбаса та сир</p>
+            <p class="price">140 грн</p>
+            <button onclick="addToCart('Піцца Пепероні', 140)">Додати</button>
+        </div>
+
+        <div class="item food">
+            <img src="https://img.postershop.me/12555/8bc63bea-d14d-4b6a-8880-7b044c715fc9_image.jpg" alt="Бургер класичний">
+            <h3>Бургер класичний 🍔</h3>
+            <p class="desc">Яловичина, сир, овочі</p>
+            <p class="price">90 грн</p>
+            <button onclick="addToCart('Бургер класичний', 90)">Додати</button>
+        </div>
+
+        <div class="item food">
+            <img src="https://assets.dots.live/misteram-public/0198cd18-2343-73dc-b9d9-698b30f4df63-826x0.png" alt="Чізбургер">
+            <h3>Чізбургер 🧀</h3>
+            <p class="desc">Більше сиру, більше смаку</p>
+            <p class="price">100 грн</p>
+            <button onclick="addToCart('Чізбургер', 100)">Додати</button>
+        </div>
+
+        <div class="item food">
+            <img src="https://blog.comfy.ua/wp-content/uploads/2020/02/foto-0-10.jpg" alt="Картопля фрі">
+            <h3>Картопля фрі 🍟</h3>
+            <p class="desc">Хрустка, з соусом</p>
+            <p class="price">60 грн</p>
+            <button onclick="addToCart('Картопля фрі', 60)">Додати</button>
+        </div>
+
+        <div class="item food">
+            <img src="https://shuba.life/static/content/thumbs/1824x912/2/ee/3kknvf---c2x1x50px50p-up--28954fa3f3ec65c2229481428371aee2.jpg" alt="Салат Цезар">
+            <h3>Салат Цезар 🥗</h3>
+            <p class="desc">Курка, сир, соус Цезар</p>
+            <p class="price">110 грн</p>
+            <button onclick="addToCart('Салат Цезар', 110)">Додати</button>
+        </div>
+
+        <div class="item dessert">
+            <img src="https://la-torta.ua/content/uploads/images/12-cake.jpg" alt="Чізкейк">
+            <h3>Чізкейк 🍰</h3>
+            <p class="desc">Ніжний сирний десерт</p>
+            <p class="price">80 грн</p>
+            <button onclick="addToCart('Чізкейк', 80)">Додати</button>
+        </div>
+
+        <div class="item dessert">
+            <img src="https://lasunka.com/s165-prew.jpg" alt="Тірамісу">
+            <h3>Тірамісу 🍰</h3>
+            <p class="desc">Італійський десерт</p>
+            <p class="price">85 грн</p>
+            <button onclick="addToCart('Тірамісу', 85)">Додати</button>
+        </div>
+
+        <div class="item drink">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2Lg7TGluJAsqRBGHsrOBc7R-JAaR3QHNkcA&s" alt="Кава еспресо">
+            <h3>Кава еспресо ☕</h3>
+            <p class="desc">Міцна чорна кава</p>
+            <p class="price">40 грн</p>
+            <button onclick="addToCart('Еспресо', 40)">Додати</button>
+        </div>
+
+        <div class="item drink">
+            <img src="https://gemini.ua/wp-content/uploads/2024/06/chomu-zrobiti-kapuchino-garyachishe-ce-nepravilnij-zapit-do-barista.jpg" alt="Капучино">
+            <h3>Капучино ☕</h3>
+            <p class="desc">З молочною пінкою</p>
+            <p class="price">55 грн</p>
+            <button onclick="addToCart('Капучино', 55)">Додати</button>
+        </div>
+
+        <div class="item drink">
+            <img src="https://www.parklandrest.kiev.ua/wp-content/uploads/2025/06/img_0087.jpg" alt="Лате">
+            <h3>Лате ☕</h3>
+            <p class="desc">Ніжний молочний смак</p>
+            <p class="price">60 грн</p>
+            <button onclick="addToCart('Лате', 60)">Додати</button>
+        </div>
+
+        <div class="item drink">
+            <img src="https://img.tsn.ua/cached/811/tsn-d7721072f5f1787fa1f16a6df613a75f/thumbs/1200x630/f1/8b/3c30b19686ef063dd7464456c5818bf1.jpeg" alt="Апельсиновий сік">
+            <h3>Апельсиновий сік 🧃</h3>
+            <p class="desc">Свіжовичавлений</p>
+            <p class="price">50 грн</p>
+            <button onclick="addToCart('Апельсиновий сік', 50)">Додати</button>
+        </div>
+
+        <div class="item drink">
+            <img src="https://zira.uz/wp-content/uploads/2018/07/coca-cola-co.jpg" alt="Кола">
+            <h3>Кола 🥤</h3>
+            <p class="desc">Охолоджена</p>
+            <p class="price">45 грн</p>
+            <button onclick="addToCart('Кола', 45)">Додати</button>
+        </div>
+
+    </div>
+</div>
+
+<div class="cart menu-container">
+    <h2>🛒 Кошик</h2>
+    <div id="cart-items"></div>
+    <p><b>Сума: <span id="total">0</span> грн</b></p>
+    
+    <div class="cart-actions">
+        <button class="clear-btn" onclick="clearCart()">Очистити</button>
+        <button class="checkout-btn" onclick="openCheckout()">Оформити замовлення</button>
+    </div>
+</div>
+
+<div id="checkout-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeCheckout()">&times;</span>
+        <h2>Оформлення замовлення</h2>
+        <p>До сплати: <b id="modal-total">0</b> <b>грн</b></p>
+        
+        <form onsubmit="submitOrder(event)">
+            <input type="text" placeholder="Ваше ім'я" required>
+            <input type="tel" placeholder="Номер телефону" required>
+            <select required>
+                <option value="" disabled selected>Виберіть спосіб оплати</option>
+                <option value="card">Карткою онлайн</option>
+                <option value="cash">Готівкою при отриманні</option>
+            </select>
+            <button type="submit" class="pay-btn">Підтвердити оплату</button>
+        </form>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
